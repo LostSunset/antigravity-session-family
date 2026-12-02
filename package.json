@@ -1,0 +1,21 @@
+{
+  "name": "antigravity-session-family",
+  "version": "1.0.0",
+  "description": "Main/child conversation tree (Side Session, BTW, Fork), cross-session peer messaging, lifecycle hooks, and drag-and-drop/right-click MCP App panel for Antigravity 2.0.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build:ui": "node ui/build.mjs",
+    "build": "npm run build:ui",
+    "test": "node --no-warnings tests/test-core.mjs",
+    "start": "node --no-warnings server/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.4"
+  }
+}

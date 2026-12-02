@@ -1,0 +1,17 @@
+{
+  "name": "session-family",
+  "displayName": "Session Family",
+  "version": "1.0.0",
+  "description": "Manage parent-child conversation trees (Side Session, BTW, Fork) with drag-and-drop & right-click UI, cross-session messaging, and automatic parent reporting.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "LostSunset",
+    "url": "https://github.com/LostSunset"
+  },
+  "repository": "https://github.com/LostSunset/antigravity-session-family",
+  "suggestedPrompts": [
+    "打開 Session Family 主子對話樹面板",
+    "從目前的對話開一個 BTW 子對話研究這個問題，不要污染主對話",
+    "把這個支線任務 Fork 成一個 Side Session 並在完成後回報主對話"
+  ]
+}

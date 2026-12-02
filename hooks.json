@@ -1,0 +1,25 @@
+{
+  "session-family-lifecycle": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node --no-warnings ./hooks/lifecycle.mjs",
+        "timeout": 15
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node --no-warnings ./hooks/lifecycle.mjs",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node --no-warnings ./hooks/lifecycle.mjs",
+        "timeout": 15
+      }
+    ]
+  }
+}
